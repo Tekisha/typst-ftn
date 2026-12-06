@@ -1,12 +1,12 @@
 #let format_strane = "iso-b5"         // могуће вредности: iso-b5, a4
 #let naslov = "Шаблон и упутство за писање завршних радова"
-#let autor = "Уписати име и презиме"
+#let autor = "Теодор Видаковић"
 
 // На енглеском
 #let naslov_eng = "Template and tutorial for thesis preparation"
-#let autor_eng = "Upisati ime i prezime na latinici"
+#let autor_eng = "Teodor Vidakovic"
 
-#let indeks = "Уписати индекс"
+#let indeks = "R2 13/2025"
 
 // Име и презиме ментора
 #let mentor = "Игор Дејановић"
