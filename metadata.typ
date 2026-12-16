@@ -1,9 +1,9 @@
 #let format_strane = "iso-b5"         // могуће вредности: iso-b5, a4
-#let naslov = "Шаблон и упутство за писање завршних радова"
+#let naslov = [Језик за декларативно форматирање апстрактног синтаксног стабла у _Parglare_-у]
 #let autor = "Теодор Видаковић"
 
 // На енглеском
-#let naslov_eng = "Template and tutorial for thesis preparation"
+#let naslov_eng = "A Language for Declarative Abstract Syntax Tree Formatting in Parglare"
 #let autor_eng = "Teodor Vidakovic"
 
 #let indeks = "R2 13/2025"
