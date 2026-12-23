@@ -21,18 +21,15 @@
 
 #let godina = [#datetime.today().year()]
 
-#let kljucne_reci = "Шаблон, завршни рад, упутство"
+#let kljucne_reci = "форматирање кода, pretty printing, апстрактно синтаксно стабло, алгебра докумената, језик специфичан за домен, Parglare"
 #let apstrakt = [
-     Овај документ представља упутство за писање завршних радова на Факултету
-     техничких наука Универзитета у Новом Саду. У исто време је и шаблон за Typst.
+     У раду је размотрен проблем претварања апстрактног синтаксног стабла (AST) у текст, познат као _pretty_ _printing_. Правила форматирања се често пишу ручно као обилазак стабла, па се мешају са логиком програма. Предложен је језик специфичан за домен којим се та правила задају декларативно, на основу алгебре документа. Правила се бирају по класи чвора и по контексту, па исти чвор може имати различит изглед у различитим окружењима.
 ]
 
 // На енглеском
-#let kljucne_reci_eng = "Template, thesis, tutorial"
+#let kljucne_reci_eng = "code formatting, pretty printing, abstract syntax tree, document algebra, domain-specific language, Parglare"
 #let apstrakt_eng = [
-     This document provides guidelines for writing final theses at the Faculty
-     of Technical Sciences, University of Novi Sad. At the same time, it serves
-     as a Typst template.
+     This thesis addresses the problem of converting an abstract syntax tree (AST) into text, known as pretty printing. Formatting rules are often written by hand as a tree traversal, so they are mixed with the program logic. A domain-specific language is proposed in which these rules are specified declaratively, based on document algebra. Rules are selected by node class and, where needed, by context, so the same node can look different in different environments.
 ]
 
 // TODO: Текст задатка добијате од ментора. Заменити доле #lorem(100) са текстом задатка.
